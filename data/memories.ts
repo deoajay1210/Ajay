@@ -11,6 +11,7 @@
  *  The dates below are SAMPLES — replace them with your real ones.
  */
 export type Memory = {
+  
   date: string;
   title: string;
   /** Optional — leave it out for a text-only memory card. */
